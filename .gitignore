@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+.neon
+
+# exceção: o modelo de variáveis pode ir para o Git
+!.env.example
